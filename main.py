@@ -43,9 +43,10 @@ def review_logic(stars: int = 4) -> str:
     """Why four stars, not five: the fifth is withheld for the trash lid.
 
     The dog is not angry, it is negotiating. Dinner is late, the good
-    trash is locked, and the slipper incident is still on file — yet
-    the couch spot is warmed nightly, so the lease gets renewed with
-    one star held hostage until management improves.
+    trash is locked, and the slipper incident is still on file — those
+    three grievances cost management the fifth star. The warmed couch
+    spot earns the other four and the return visit: complaint filed,
+    lease renewed, one star held hostage until the trash opens.
     """
     if stars >= 5:
         return "suspiciously satisfied"
